@@ -1,0 +1,57 @@
+h2 {
+    color: red;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px;
+    background-image: url('image/hero.jpg');
+}
+
+.categories h2 {
+    text-align: center;
+    padding: 20px;
+}
+.collapse{
+    float: right;
+    margin-right: 20px;
+}
+
+.card {
+    display: inline;
+    margin: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+.card a{
+    overflow: hidden;
+}
+.footer {
+    background: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer a {
+    color: #ddd;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: white;
+}
+/* contact */
+.contact-body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact-card{
+    width: 50%;
+    padding: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
